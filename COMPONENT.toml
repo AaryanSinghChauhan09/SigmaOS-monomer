@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-monomer"
+version = "0.1.0"
+category = "gui-platform"
+description = "SigmaOS Monomer — cross-platform Haskell-inspired declarative GUI"
