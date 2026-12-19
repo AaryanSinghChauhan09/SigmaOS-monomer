@@ -1,6 +1,6 @@
 ---
 name: sigmaos-monomer-maintenance
-description: Maintain SigmaOS-monomer (system): SigmaOS Monomer — cross-platform Haskell-inspired declarative GUI
+description: "Maintain SigmaOS-monomer (system): SigmaOS Monomer — cross-platform Haskell-inspired declarative GUI"
 ---
 
 # SigmaOS-monomer Maintenance & Parity Skill
